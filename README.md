@@ -1,73 +1,52 @@
-# React + TypeScript + Vite
+# HRMS Lite - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, high-performance web interface for the HRMS Lite application. Built with React and optimized for speed and visual excellence.
 
-Currently, two official plugins are available:
+## ✨ Key Features
+- **Modern Dashboard**: Real-time statistics for employee counts and attendance trends.
+- **Employee Directory**: Manage personnel with dynamic department-wise filtering and search.
+- **Attendance System**: User-friendly marking system with optimistic UI updates and real-time syncing.
+- **Advanced Reports**: Comprehensive attendance summaries and date-range logs with **CSV Export**.
+- **Dynamic Selection**: Automatically populates filters and forms based on existing personnel data.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠 Tech Stack
+- **Framework**: [React](https://react.dev/) (with [Vite](https://vitejs.dev/))
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **State Management**: [Redux Toolkit](https://redux-toolkit.js.org/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Date Handling**: `date-fns`
 
-## React Compiler
+## 💻 Local Setup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 1. Prerequisite
+Ensure you have **Node.js 18+** and **npm** installed.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 2. Clone and Navigate
+```powershell
+cd frontend
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 3. Install Dependencies
+```powershell
+npm install
 ```
+
+### 4. Set Environment Variables
+Create a `.env` file in the `frontend` folder:
+```text
+VITE_API_URL=http://localhost:8000
+```
+
+### 5. Run Development Server
+```powershell
+npm run dev
+```
+The application will be available at `http://localhost:5173`.
+
+## 🎨 Theme & UI
+The project follows a "Vibrant & Premium" design philosophy using:
+- Glassmorphism effects
+- Modern typography (Inter/Sans)
+- Subtle micro-animations
+- Adaptive responsive layouts
